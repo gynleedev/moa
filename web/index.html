@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MOA · My Otaku Archive</title>
+  <meta name="description" content="내 굿즈를 차곡차곡 모아두는 로컬 우선 굿즈 아카이브" />
+  <link rel="icon" href="assets/acorn.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+  <div class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+    <header class="mobile-header" id="mobile-header"></header>
+    <main class="main" id="main" tabindex="-1"></main>
+    <nav class="tabbar" id="tabbar" aria-label="주요 메뉴"></nav>
+  </div>
+  <div class="modal-root" id="modal-root"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
